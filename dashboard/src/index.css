@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dashboard Design System - Professional Security Dashboard */
+
+@layer base {
+  :root {
+    /* Dashboard Background */
+    --background: 220 5% 96%;
+    --foreground: 30 41% 20%;
+
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 30 41% 20%;
+    --card-hover: 210 40% 98%;
+
+    /* Dashboard Primary Colors */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 55%;
+
+    /* Dashboard Secondary */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 9% 46%;
+
+    /* Dashboard Accent */
+    --accent: 220 14% 96%;
+    --accent-foreground: 220 9% 46%;
+
+    /* Status Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+
+    /* Dashboard Specific */
+    --dashboard-nav: 224 71% 4%;
+    --dashboard-nav-foreground: 210 20% 98%;
+    --dashboard-sidebar: 0 0% 100%;
+    --dashboard-border: 220 13% 91%;
+
+    /* Form Elements */
+    --input: 0 0% 100%;
+    --input-border: 220 13% 91%;
+    --ring: 217 91% 60%;
+
+    /* Muted Elements */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 41% 20%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dashboard Dark Mode */
+    --background: 224 71% 4%;
+    --foreground: 210 20% 98%;
+
+    --card: 240 10% 8%;
+    --card-foreground: 210 20% 98%;
+    --card-hover: 240 10% 10%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 55%;
+
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 210 20% 98%;
+
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 210 20% 98%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+
+    --dashboard-nav: 224 71% 4%;
+    --dashboard-nav-foreground: 210 20% 98%;
+    --dashboard-sidebar: 240 10% 8%;
+    --dashboard-border: 240 3.7% 15.9%;
+
+    --input: 240 10% 8%;
+    --input-border: 240 3.7% 15.9%;
+    --ring: 217 91% 60%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 3.7% 15.9%;
+    --popover: 240 10% 8%;
+    --popover-foreground: 210 20% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
